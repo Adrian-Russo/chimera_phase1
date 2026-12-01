@@ -1,0 +1,40 @@
+# Environments, credentials and local configuration
+.venv/
+venv/
+.env
+.env.*
+.envrc
+*.pem
+*.key
+.netrc
+
+# Build and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage*
+build/
+dist/
+*.egg-info/
+
+# Local data, checkpoints, results and submission resources
+/.runtime/
+/data/
+/input/
+/model/
+/resources/
+/submission_resources/
+/artifacts/
+/output/
+/outputs/
+/metrics*.json
+*.log
+*.pt
+*.joblib
+*.safetensors
+*.onnx
+*.sqlite3
+*.tar
+*.tar.gz
+*.zip
